@@ -1,0 +1,21 @@
+# Build outputs & Gradle
+build/
+.gradle/
+app/build/
+
+# Local IDE & secrets
+local.properties
+*.keystore
+*.jks
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
