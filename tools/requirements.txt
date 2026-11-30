@@ -1,0 +1,8 @@
+# Python dependencies for the full 5,000+ headword data pipeline (tools/build_all.py --mode full).
+# The offline starter generator (tools/build_all.py --mode starter) requires Python 3.10+ stdlib only.
+wordfreq>=3.1.1
+nltk>=3.9.1
+lemminflect>=0.2.3
+tqdm>=4.66.0
+# Optional for audio pack synthesis (also requires ffmpeg on PATH):
+# piper-tts>=1.2.0

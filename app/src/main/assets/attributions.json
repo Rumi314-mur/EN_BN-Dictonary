@@ -1,0 +1,37 @@
+{
+  "content_version": "0.1.0-starter",
+  "build_date": "2026-11-30",
+  "dataset_mode": "starter",
+  "database_license": "CC BY-SA 4.0 (adapted dictionary content)",
+  "data_sources": [
+    {
+      "name": "Original Example Sentences",
+      "license": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "notes": "Short original English–Bangla example sentences authored for coverage gaps.",
+      "id": "original"
+    },
+    {
+      "name": "Starter Curated Entries (Unreviewed Draft)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "notes": "Initial 220-entry starter dataset bundled for offline testing. All Bangla fields are marked review_status=0 until reviewed via tools/out/review.csv.",
+      "id": "starter_curated"
+    }
+  ],
+  "audio_sources": [],
+  "fonts": [
+    {
+      "name": "Inter",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://github.com/rsms/inter/blob/master/LICENSE.txt",
+      "notes": "Latin UI and dictionary typography."
+    },
+    {
+      "name": "Noto Sans Bengali",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://fonts.google.com/noto/specimen/Noto+Sans+Bengali",
+      "notes": "Bengali script typography with full conjunct (যুক্তাক্ষর) support."
+    }
+  ]
+}

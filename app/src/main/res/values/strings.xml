@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">English to Bangla Dictionary</string>
+
+    <!-- Navigation -->
+    <string name="nav_search">Search</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_voice_search">Voice search</string>
+    <string name="cd_pronounce">Play pronunciation</string>
+    <string name="cd_add_bookmark">Save word</string>
+    <string name="cd_remove_bookmark">Remove saved word</string>
+    <string name="cd_copy_word">Copy word card</string>
+    <string name="cd_share_word">Share word card</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Offline English to Bangla</string>
+    <string name="search_placeholder">Search English words…</string>
+    <string name="wotd_title">Word of the day</string>
+    <string name="recent_title">Recent</string>
+    <string name="recent_empty_hint">Words you look up appear here for quick access.</string>
+    <string name="loading_index">Preparing offline index…</string>
+
+    <!-- Search -->
+    <string name="search_bengali_notice_title">Bangla to English is not available yet</string>
+    <string name="search_bengali_notice_body">This version searches English words and shows Bangla meanings. Please type an English word.</string>
+    <string name="search_no_results_title">No matching word found</string>
+    <string name="search_no_results_body">Check the spelling or try a shorter root word.</string>
+    <string name="search_did_you_mean">Did you mean…</string>
+    <string name="search_form_of">%1$s → form of %2$s</string>
+    <string name="search_report_missing">Report missing word</string>
+    <string name="report_missing_email_subject">Missing word request: %1$s</string>
+    <string name="report_missing_email_body">Please consider adding the English word "%1$s" to English to Bangla Dictionary.</string>
+    <string name="voice_coming_soon">Voice search arrives in Milestone 4.</string>
+    <string name="audio_coming_soon">Pronunciation player arrives in Milestone 4.</string>
+
+    <!-- Word Detail -->
+    <string name="accent_us">US</string>
+    <string name="accent_uk">UK</string>
+    <string name="detail_synonyms">Synonyms</string>
+    <string name="detail_antonyms">Antonyms</string>
+    <string name="detail_word_forms">Word forms</string>
+    <string name="detail_not_found">This word could not be found in the offline dictionary.</string>
+    <string name="detail_copied">Word card copied</string>
+    <string name="detail_source_line">Sources: %1$s · CC BY-SA 4.0</string>
+    <string name="detail_unreviewed_note">Draft Bangla translation — pending native speaker review.</string>
+
+    <!-- Placeholders for M5 screens -->
+    <string name="saved_empty_title">No saved words yet</string>
+    <string name="saved_empty_body">Bookmark any word to review it offline here.</string>
+    <string name="history_empty_title">No search history yet</string>
+    <string name="history_empty_body">Words you open will appear here.</string>
+    <string name="settings_m5_notice">Theme, text size, accent, daily word, and attributions settings arrive in Milestone 5.</string>
+</resources>

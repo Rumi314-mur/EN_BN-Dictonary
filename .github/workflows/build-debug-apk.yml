@@ -1,0 +1,57 @@
+name: Build Debug APK
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Ensure Android SDK Platform 35 and Build-Tools 35.0.0
+        run: |
+          yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-35" \
+            "build-tools;35.0.0"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.9
+
+      - name: Run unit tests and assemble Debug APK
+        run: gradle testDebugUnitTest assembleDebug --stacktrace
+
+      - name: Report Debug APK size in job summary
+        run: |
+          APK_FILE=$(ls -1 app/build/outputs/apk/debug/*.apk | head -n 1)
+          APK_NAME=$(basename "$APK_FILE")
+          APK_BYTES=$(stat -c%s "$APK_FILE")
+          APK_MB=$(awk "BEGIN { printf \"%.2f\", $APK_BYTES / (1024 * 1024) }")
+          {
+            echo "## Debug APK Build Summary"
+            echo ""
+            echo "- **APK**: \`$APK_NAME\`"
+            echo "- **Size**: ${APK_MB} MB (${APK_BYTES} bytes)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Debug APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: english-to-bangla-dictionary-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 30
